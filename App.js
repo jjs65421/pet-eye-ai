@@ -16,7 +16,7 @@ const DOG_PAW = require('./assets/dog-paw.png');
 const CAT_PAW = require('./assets/cat-paw.png');
 const APP_ICON = require('./assets/icon.png');
 // This computer's LAN address. For a physical phone, connect it to the same Wi-Fi.
-const AI_SERVER_URL = process.env.EXPO_PUBLIC_AI_SERVER_URL || 'http://192.168.219.130:8000';
+const AI_SERVER_URL = process.env.EXPO_PUBLIC_AI_SERVER_URL || 'http://192.168.219.172:8000';
 
 const Button = ({ children, onPress, secondary }) => <Pressable onPress={onPress} style={[s.button, secondary && s.secondary]}><Text style={[s.buttonText, secondary && s.secondaryText]}>{children}</Text></Pressable>;
 const Pill = ({ children, tone = 'neutral' }) => <View style={[s.pill, s[`pill_${tone}`]]}><Text style={[s.pillText, s[`pillText_${tone}`]]}>{children}</Text></View>;
